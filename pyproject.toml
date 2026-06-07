@@ -10,7 +10,7 @@ requires-python = ">=3.10"
 dependencies = ["click>=8.1", "pypdf>=4.0"]
 
 [project.scripts]
-pdf-merger = "cli:main"   # cli.py 안의 click 엔트리 함수/그룹 이름
+merge-pdf = "cli:main"   # cli.py 안의 click 엔트리 함수/그룹 이름
 
 [tool.flit.module]
 name = "cli"            # 단일 모듈 이름을 명시
